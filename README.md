@@ -13,7 +13,7 @@ CS student at Michigan State University (Class of 2027) — writing C++ and Pyth
 ## Projects
 - [**Hash Table (C++)**](https://github.com/SaifSamhouri/hash-table-cpp) — Double hashing, tombstone deletion, auto-resizing
 -  **Circular Deque (C++)** — O(1) operations, sliding window & DP applications
--  **Word Search Solver (C++)** — 8-directional grid search with edge case handling
+- [**Word Search Solver (C++)**](https://github.com/SaifSamhouri/word-search-cpp) — 8-directional grid search with edge case handling
 -  **Linked List (C++)** — Templated with deep copy semantics
 
 ## Connect with me
