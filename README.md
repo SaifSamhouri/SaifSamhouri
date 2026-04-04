@@ -1,6 +1,6 @@
 # Hi, I'm Saif Samhouri 👋
 
-I'm a Computer Science student at Michigan State University (Expected May 2027) passionate about building efficient, well-structured software.
+CS student at Michigan State University (Class of 2027) — writing C++ and Python, breaking problems down, and figuring out how to implement a solution.
 
 ## Languages & Tools
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
