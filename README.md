@@ -4,7 +4,7 @@ CS student at Michigan State University (Class of 2027). I mostly write C++ and 
 
 ## What I've been up to
 - **Software Development Intern @ General International Group (Summer 2026)** — wrote C++ backend code for an electronic access control system tying together card readers, cameras, and door locks across a large office building
-- **Iris** — a voice-first AI assistant for macOS I'm building on my own (speech-to-text, multi-model LLM routing, long-term memory)
+- [**Iris**](https://github.com/SaifSamhouri/iris) — a voice-first AI assistant for macOS I'm building on my own (speech-to-text, multi-model LLM routing, long-term memory)
 - Coursework in operating systems, parallel computing, and machine learning
 
 ## Languages & Tools
@@ -20,6 +20,7 @@ CS student at Michigan State University (Class of 2027). I mostly write C++ and 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ## Projects
+- [**Iris (Python, FastAPI, Electron, React)**](https://github.com/SaifSamhouri/iris) — voice-first macOS assistant with local Whisper STT, DeepSeek/Groq/Claude routing, ~100 callable tools, and ChromaDB memory
 - [**Hash Table (C++)**](https://github.com/SaifSamhouri/hash-table-cpp) — double hashing, tombstone deletion, auto-resizing
 - [**Circular Deque (C++)**](https://github.com/SaifSamhouri/circular-deque-cpp) — O(1) operations, auto grow/shrink, sliding window maximum
 - [**Word Search Solver (C++)**](https://github.com/SaifSamhouri/word-search-cpp) — 8-directional grid search with edge case handling
