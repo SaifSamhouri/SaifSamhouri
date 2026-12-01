@@ -27,5 +27,5 @@ CS student at Michigan State University (Class of 2027). I mostly write C++ and 
 - [**Linked List (C++)**](https://github.com/SaifSamhouri/linked-list-cpp) — templated, with deep copy semantics
 
 ## Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/SaifSamhouri)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/SamhouriSaif)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Ssamhouri05@gmail.com)
